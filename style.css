@@ -1578,6 +1578,44 @@ transparent 65%)
 .manager-offer strong {
   color:var(--blue)
 }
+.manager-offer {
+  gap:14px
+}
+.manager-launch {
+  display:grid
+}
+.manager-prices {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px
+}
+.manager-prices>div {
+  display:grid;
+  align-content:start;
+  gap:3px;
+  padding:11px 12px;
+  border:1px solid rgba(47,124,246,.22);
+  border-radius:7px;
+  background:rgba(4,14,27,.35)
+}
+.manager-prices b {
+  color:#dbe9ff;
+  font:1.55rem/1.1 "Bebas Neue";
+  letter-spacing:.4px
+}
+.manager-prices b em {
+  font:.72rem "Exo 2";
+  font-style:normal
+}
+.manager-prices .manager-annual {
+  border-color:var(--blue);
+  background:rgba(47,124,246,.14);
+  box-shadow:inset 0 0 22px rgba(47,124,246,.08)
+}
+.manager-annual span {
+  color:#8db8ff;
+  font-weight:700
+}
 .ecosystem {
   background:radial-gradient(circle at 15% 50%,
 rgba(0,200,255,
@@ -1750,6 +1788,7 @@ transparent 28rem),
   .obd-showcase img { width:min(390px,104%); }
   .product-card h2 { font-size:3.15rem; }
   .product-card p { min-height:0; }
+  .manager-prices { grid-template-columns:1fr; }
 }
 /* Mantem as imagens principais totalmente dentro dos cards. */
 .hero-manager .manager-showcase {
