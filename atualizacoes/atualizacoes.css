@@ -1,0 +1,74 @@
+/* Central de atualizações RR: usa as cores e fontes de ../style.css */
+.upd-nav { display: flex; align-items: center; gap: 22px; margin-left: auto; }
+.upd-nav a:not(.nav-cta) { color: var(--muted2); font-weight: 600; }
+.upd-nav a:not(.nav-cta):hover { color: var(--text); }
+
+.upd-main { max-width: 1180px; margin: 0 auto; padding: 140px 24px 80px; }
+
+.upd-hero h1 {
+  margin: 10px 0 8px;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(48px, 7vw, 84px);
+  font-weight: 400;
+  letter-spacing: 1px;
+  line-height: 1;
+}
+.upd-hero h1 span { color: var(--cyan); }
+.upd-hero p { max-width: 640px; color: var(--muted2); font-size: 18px; margin: 0 0 40px; }
+
+.upd-lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 22px; }
+.upd-aviso { color: var(--muted); }
+
+/* .btn do site define display e anularia o atributo hidden */
+.upd-card [hidden] { display: none !important; }
+
+.upd-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 26px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: linear-gradient(180deg, var(--surface2), var(--surface));
+  box-shadow: var(--shadow);
+}
+.upd-topo { display: flex; gap: 16px; align-items: center; }
+.upd-img { width: 84px; height: 84px; object-fit: contain; border-radius: 14px; background: rgba(255, 255, 255, .05); flex: none; }
+.upd-nome { margin: 0; font-size: 22px; }
+.upd-resumo { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+
+.upd-rotulo {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--muted);
+  font-family: "Share Tech Mono", monospace;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.upd-numero { font-family: "Share Tech Mono", monospace; font-size: 30px; color: var(--cyan); }
+.upd-data { margin-left: 10px; color: var(--muted2); }
+.upd-notas p { margin: 0; color: var(--muted2); white-space: pre-line; }
+.upd-como ol { margin: 0; padding-left: 20px; color: var(--muted2); }
+.upd-como li + li { margin-top: 6px; }
+
+.upd-baixar { align-self: flex-start; margin-top: auto; }
+.upd-sha { color: var(--muted); font-family: "Share Tech Mono", monospace; font-size: 11px; word-break: break-all; }
+.upd-indisponivel { margin-top: auto; color: var(--gold); }
+
+.upd-ajuda {
+  margin-top: 56px;
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+}
+.upd-ajuda h2 { margin: 0 0 6px; }
+.upd-ajuda p { margin: 0 0 18px; color: var(--muted2); }
+
+@media (max-width: 640px) {
+  .upd-main { padding-top: 110px; }
+  .upd-nav { display: none; } /* "Falar com a RR" continua no fim da página */
+  .upd-card, .upd-ajuda { padding: 20px; }
+}

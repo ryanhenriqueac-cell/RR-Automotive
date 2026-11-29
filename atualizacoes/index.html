@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Central de atualizações | RR Automotive</title>
+    <meta name="description" content="Versão mais nova de cada produto RR Automotive e como atualizar: App RR, RR OBD PRO e RR Compression Pro.">
+    <meta name="theme-color" content="#050912">
+    <link rel="icon" href="../logo-rr-automotive.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Exo+2:wght@300;400;500;600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="atualizacoes.css">
+  </head>
+  <body>
+    <header class="site-header is-scrolled">
+      <a class="brand" href="../">
+        <img src="../logo-rr-automotive.png" alt="RR Automotive">
+        <span><em>RR</em> Automotive</span>
+        <small>Tecnologia automotiva</small>
+      </a>
+      <nav class="upd-nav">
+        <a href="../">Voltar ao site</a>
+        <a class="nav-cta" href="https://wa.me/5531997851561?text=Olá!%20Preciso%20de%20ajuda%20com%20uma%20atualização%20RR" target="_blank" rel="noopener">Ajuda com atualização</a>
+      </nav>
+    </header>
+
+    <main class="upd-main">
+      <section class="upd-hero">
+        <div class="tech-line">Central de atualizações</div>
+        <h1>Atualizações <span>RR</span></h1>
+        <p>A versão mais nova de cada produto RR e como atualizar o seu.</p>
+      </section>
+
+      <section class="upd-lista" id="lista" aria-live="polite">
+        <p class="upd-aviso" id="carregando">Carregando versões…</p>
+        <noscript><p class="upd-aviso">Ative o JavaScript para ver as versões.</p></noscript>
+      </section>
+
+      <section class="upd-ajuda">
+        <h2>Dúvidas para atualizar?</h2>
+        <p>Fale com a RR pelo WhatsApp e informe o produto e a versão que aparece no seu equipamento ou no app.</p>
+        <a class="btn btn-green" href="https://wa.me/5531997851561?text=Olá!%20Preciso%20de%20ajuda%20com%20uma%20atualização%20RR" target="_blank" rel="noopener">Falar com a RR</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <strong><em>RR</em> Automotive</strong>
+      <nav><a href="../">Site RR Automotive</a></nav>
+      <small>© 2026 RR Automotive. Todos os direitos reservados.</small>
+    </footer>
+
+    <template id="modelo">
+      <article class="upd-card">
+        <div class="upd-topo">
+          <img class="upd-img" alt="">
+          <div>
+            <h2 class="upd-nome"></h2>
+            <p class="upd-resumo"></p>
+          </div>
+        </div>
+        <div class="upd-versao">
+          <span class="upd-rotulo">Versão mais nova</span>
+          <strong class="upd-numero"></strong>
+          <small class="upd-data"></small>
+        </div>
+        <div class="upd-notas" hidden>
+          <span class="upd-rotulo">O que mudou</span>
+          <p></p>
+        </div>
+        <div class="upd-como">
+          <span class="upd-rotulo">Como atualizar</span>
+          <ol></ol>
+        </div>
+        <a class="btn btn-green upd-baixar" hidden></a>
+        <small class="upd-sha" hidden></small>
+        <small class="upd-indisponivel" hidden>Arquivo de atualização ainda não disponível nesta página.</small>
+      </article>
+    </template>
+
+    <script src="atualizacoes.js"></script>
+  </body>
+</html>

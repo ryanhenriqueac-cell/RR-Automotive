@@ -1,0 +1,40 @@
+{
+  "produtos": [
+    {
+      "id": "app",
+      "nome": "App RR Automotive",
+      "resumo": "Central do reparador: RR OBD PRO, RR Compression, RR TPMS e RR Manager.",
+      "imagem": "../logo-rr-automotive.png",
+      "fonte": "app/atualizacao.json",
+      "botao": "Baixar o app (APK)",
+      "como": [
+        "Kit profissional RR: o tablet atualiza sozinho, quando ninguém está usando. Não precisa fazer nada.",
+        "Celular ou tablet Android: baixe o arquivo abaixo e abra para instalar (o Android pode pedir para permitir a instalação)."
+      ]
+    },
+    {
+      "id": "obd-pro",
+      "nome": "RR OBD PRO",
+      "resumo": "Scanner de diagnóstico OBD-II.",
+      "imagem": "../produto-rr-obd-pro.png",
+      "fonte": "obd-pro/versao.json",
+      "botao": "Baixar firmware",
+      "como": [
+        "A atualização do equipamento é feita pelo cabo USB, no computador.",
+        "Em breve: atualizar direto por esta página, pelo Google Chrome do computador."
+      ]
+    },
+    {
+      "id": "compression",
+      "nome": "RR Compression Pro",
+      "resumo": "Compressão absoluta e relativa dos cilindros.",
+      "imagem": "../logo-rr-automotive.png",
+      "fonte": "compression/versao.json",
+      "botao": "Baixar firmware",
+      "como": [
+        "A atualização do equipamento é feita pelo cabo USB, no computador.",
+        "Em breve: atualizar direto por esta página, pelo Google Chrome do computador."
+      ]
+    }
+  ]
+}
