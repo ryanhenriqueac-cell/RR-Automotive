@@ -2048,3 +2048,8 @@ transparent 28rem),
     font-size: clamp(2rem, 10vw, 2.75rem);
   }
 }
+
+/* Menu com "Atualizações": em telas médias o @ do Instagram sai do topo (continua no Contato) */
+@media (min-width: 1041px) and (max-width: 1180px) {
+  .main-nav .nav-ig { display: none; }
+}
