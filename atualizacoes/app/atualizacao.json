@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1.0",
+  "versionCode": 2,
+  "versionName": "0.2.0",
   "date": "2026-12-03",
-  "url": "rr-automotive-0.1.0.apk",
-  "sha256": "74d9aaaa20e35cf954ab6caf048a632ba337e4b889ba36833bec1cc54fe02a20",
-  "notes": "Primeira versão do app RR Automotive."
+  "url": "rr-automotive-0.2.0.apk",
+  "sha256": "3ef19e45ac93ca20ce7ddb2b8089ef25c45ab4e6662d1e10ff24f15a5a4cee81",
+  "notes": "Montagem do kit por QR Code no primeiro uso do tablet."
 }
