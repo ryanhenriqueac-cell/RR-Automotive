@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+/*
+ * Padrão RR v1 — PROPOSTA, aguardando aprovação do dono (docs/MARCA-RR.md).
+ * Base comum a todos os sites RR + cor de destaque de cada produto em --produto.
+ */
+:root {
+  /* Oficiais RR (medidas no logo) */
+  --rr-azul: #002449;
+  --rr-creme: #f4e8b5;
+
+  /* Tema escuro (o mesmo do InfoTech, OBD PRO Site e Manager App) */
+  --fundo: #07111f;
+  --superficie: #0d1b2f;
+  --superficie-2: #12243c;
+  --superficie-3: #182f4d;
+  --linha: rgb(255 255 255 / 0.1);
+  --texto: #edf3fb;
+  --texto-suave: #91a3ba;
+
+  /* Estados */
+  --sucesso: #4fd1a1;
+  --atencao: #f5b14c;
+  --erro: #ef6262;
+  --whatsapp: #25d366;
+
+  /* Cor do produto. Padrão: a própria RR Automotive (creme sobre azul). */
+  --produto: var(--rr-creme);
+  --produto-2: #fbf3d2;
+  --produto-tinta: var(--rr-azul);
+}
+
+/* Cada produto troca só estas três cores; todo o resto do padrão continua igual. */
+[data-produto="obd-pro"] {
+  --produto: #1e9fe0;
+  --produto-2: #5cc4f2;
+  --produto-tinta: #04263d;
+}
+[data-produto="manager"] {
+  --produto: #d7a63a;
+  --produto-2: #f1c75b;
+  --produto-tinta: #2a1d00;
+}
+
+@theme inline {
+  --color-rr-azul: var(--rr-azul);
+  --color-rr-creme: var(--rr-creme);
+  --color-fundo: var(--fundo);
+  --color-superficie: var(--superficie);
+  --color-superficie-2: var(--superficie-2);
+  --color-superficie-3: var(--superficie-3);
+  --color-linha: var(--linha);
+  --color-texto: var(--texto);
+  --color-texto-suave: var(--texto-suave);
+  --color-sucesso: var(--sucesso);
+  --color-atencao: var(--atencao);
+  --color-erro: var(--erro);
+  --color-whatsapp: var(--whatsapp);
+  --color-produto: var(--produto);
+  --color-produto-2: var(--produto-2);
+  --color-produto-tinta: var(--produto-tinta);
+
+  --font-sans: var(--font-exo2), "Segoe UI", Arial, sans-serif;
+  --font-titulo: var(--font-bebas), var(--font-exo2), sans-serif;
+  --font-mono: var(--font-share-tech-mono), ui-monospace, monospace;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background:
+    radial-gradient(circle at top right, rgb(244 232 181 / 0.07), transparent 32rem),
+    linear-gradient(135deg, #06101e 0%, #0a1728 48%, var(--fundo) 100%);
+  background-color: var(--fundo);
+  color: var(--texto);
+}
+
+:focus-visible {
+  outline: 2px solid var(--produto-2);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

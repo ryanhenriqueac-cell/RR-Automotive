@@ -8,24 +8,28 @@ Trabalho na branch `reconstrucao`. O site atual (branch `main`, GitHub Pages, rr
 - [x] `docs/INVENTARIO.md`: conteúdo, preços, links, imagens, SEO, produtos, problemas
 - [x] Mapear quem depende da Central de atualizações (app, script de publicação, Chrome do kit)
 - [x] `docs/ARQUITETURA.md`: proposta de tecnologia, hospedagem e organização
-- [ ] Aprovação do dono e respostas às decisões abaixo
+- [x] Aprovação do dono (2026-12-05: "pode seguir passo a passo"); decisões abaixo seguem a recomendação até resposta
 
-## Fase 1 — Padrão RR (manual da marca)
+## Fase 1 — Base do projeto
+
+Ordem trocada com o Padrão RR em 2026-12-05: a página `/padrao` precisa do projeto Next.js para existir.
+
+- [x] Next.js 16 + React 19 + TypeScript + Tailwind 4, exportação estática
+- [x] `AGENTS.md`, `CLAUDE.md`, `.gitignore`
+- [x] Fontes por `next/font`, logos em `public/marca/`
+- [x] Tokens de cor com a cor do produto em variável (`--produto`), base do Padrão RR
+- [x] Página inicial provisória com "noindex" (`dados/site.ts`)
+- [ ] Script de otimização de imagens (fica para a Fase 4)
+- [ ] Central de atualizações movida para `public/atualizacoes/` sem mudar endereço (fica para perto da troca, para não divergir da `main`, onde o app publica as versões novas)
+- [ ] `dados/produtos.ts` e `dados/contato.ts` (Fase 3, junto das páginas)
+
+## Fase 2 — Padrão RR (manual da marca)
 
 - [ ] Unir as `IDENTIDADE.md` do InfoTech, OBD PRO Site e Manager em `docs/MARCA-RR.md` (versão 1)
 - [ ] Base comum: Azul RR, Creme RR, tema escuro, superfícies, estados, fontes, espaçamentos, cantos, sombras
 - [ ] Cor de destaque de cada produto (OBD PRO ciano, Manager dourado, InfoTech creme, Compressor a definir, TPMS e App a definir)
 - [ ] Kit de peças: botão, cartão, selo, aviso, campo; regras (um destaque por tela, ícones SVG, contraste AA, reduzir movimento)
 - [ ] Página `/padrao` ao vivo para o dono ver e aprovar
-
-## Fase 2 — Base do projeto
-
-- [ ] Next.js 16 + React 19 + TypeScript + Tailwind 4, exportação estática
-- [ ] `AGENTS.md`, `CLAUDE.md`, `STATUS.md`; `.gitignore`
-- [ ] Fontes por `next/font`, logos em `public/marca/`, script de otimização de imagens
-- [ ] Central de atualizações movida para `public/atualizacoes/` sem mudar nenhum endereço
-- [ ] `dados/produtos.ts` e `dados/contato.ts`
-- [ ] Teste: build gera `out/` e os arquivos da Central saem idênticos aos atuais
 
 ## Fase 3 — Páginas
 

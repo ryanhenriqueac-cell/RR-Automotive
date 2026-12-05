@@ -1,5 +1,24 @@
 # STATUS.md — Reconstrução do site RR Automotive
 
+## 2026-12-05 — Fase 1 (base do projeto) concluída, aguardando "pode seguir"
+
+**Feito**
+- Projeto Next.js 16.4.6 + React 19.3 + TypeScript + Tailwind 4, com exportação estática (`out/`, `trailingSlash`).
+- `AGENTS.md` e `CLAUDE.md` no padrão dos projetos irmãos, com a regra dos endereços da Central de atualizações.
+- Fontes Exo 2, Bebas Neue e Share Tech Mono por `next/font`; logos RR em `public/marca/` (copiados do InfoTech).
+- `globals.css` com os tokens do Padrão RR e a cor do produto em variável (`--produto`, `--produto-2`, `--produto-tinta`), trocada por `data-produto` (RR creme, OBD PRO ciano, Manager dourado).
+- Página inicial provisória com `noindex` (`src/dados/site.ts`, `SITE_PUBLICO = false`).
+- Ordem das fases trocada no PLANO.md: base (Fase 1) antes do Padrão RR (Fase 2).
+- Arquivos do site antigo continuam na raiz, intactos; `atualizacoes/` ainda não foi movida (de propósito, ver PLANO.md).
+
+**Testado**
+- `npm run lint`: sem erros.
+- `npm run build`: 3 páginas estáticas geradas, `out/` com 1,1 MB.
+- `out/index.html`: título correto, `noindex, nofollow`, nenhuma referência a fonts.googleapis/gstatic; 8 arquivos de fonte em `out/_next/static/media/`.
+
+**Próximo passo**
+- Fase 2: `docs/MARCA-RR.md` (Padrão RR v1) e página `/padrao` com cores, fontes e peças para o dono aprovar.
+
 ## 2026-12-05 — Fase 0 concluída, aguardando aprovação
 
 **Feito**

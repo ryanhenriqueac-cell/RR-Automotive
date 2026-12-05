@@ -1,0 +1,35 @@
+# Dependências e build
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Ambientes e segredos (este repositório é público no GitHub Pages: nunca versionar valores reais)
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.p12
+keystore.properties
+
+# Logs e temporários
+npm-debug.log*
+*.log
+tmp/
+.cache/
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Documentos privados e anotações de senha: nunca vão para o Git
+privado/
+senhas*.txt
+*senha*.txt
