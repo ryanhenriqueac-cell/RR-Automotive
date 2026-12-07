@@ -17,12 +17,14 @@ Sem login, venda ou banco de dados: venda e cadastro ficam no site de cada produ
 ## Decisões confirmadas
 
 - 2026-12-05: Fase 0 aprovada pelo dono. Reconstrução na branch `reconstrucao` deste mesmo repositório (`ryanhenriqueac-cell/RR-Automotive`); a `main` continua sendo o site no ar até a troca.
+- 2026-12-07: nome oficial do compressor é **RR Compression** (sem "Pro"). A Central (`catalogo.json`) e o App RR Automotive ainda usam "RR Compression Pro": ajustar a Central junto da mudança da pasta `atualizacoes/`; o app é outro projeto (avisar o dono). A pasta `/atualizacoes/compression/` não muda.
 - Tecnologia: Next.js 16 (App Router), React 19, TypeScript, Tailwind 4, **exportação estática** (`out/`). Fontes por `next/font`, servidas do próprio domínio.
 
 ## Decisões em aberto (seguindo a recomendação até o dono decidir; ver PLANO.md)
 
 - Hospedagem: GitHub Pages com build por GitHub Actions.
-- Produtos no site, nome oficial do compressor ("RR Compression Pro" ou "RR Compressor"), preços no site institucional, endereço principal do Manager.
+- Padrão RR v1 (`docs/MARCA-RR.md`, `/padrao`): proposta, aguardando aprovação.
+- Produtos no site, preços no site institucional, endereço principal do Manager.
 
 ## Central de atualizações (regra crítica)
 

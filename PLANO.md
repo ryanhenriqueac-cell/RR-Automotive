@@ -25,11 +25,12 @@ Ordem trocada com o Padrão RR em 2026-12-05: a página `/padrao` precisa do pro
 
 ## Fase 2 — Padrão RR (manual da marca)
 
-- [ ] Unir as `IDENTIDADE.md` do InfoTech, OBD PRO Site e Manager em `docs/MARCA-RR.md` (versão 1)
-- [ ] Base comum: Azul RR, Creme RR, tema escuro, superfícies, estados, fontes, espaçamentos, cantos, sombras
-- [ ] Cor de destaque de cada produto (OBD PRO ciano, Manager dourado, InfoTech creme, Compressor a definir, TPMS e App a definir)
-- [ ] Kit de peças: botão, cartão, selo, aviso, campo; regras (um destaque por tela, ícones SVG, contraste AA, reduzir movimento)
-- [ ] Página `/padrao` ao vivo para o dono ver e aprovar
+- [x] Unir as `IDENTIDADE.md` do InfoTech, OBD PRO Site, Manager e as cores do app em `docs/MARCA-RR.md` (versão 1)
+- [x] Base comum: Azul RR, Creme RR, tema escuro, superfícies, estados, fontes, cantos
+- [x] Cor de cada produto: RR/InfoTech/App creme, OBD PRO ciano, Manager dourado (em uso); Compression laranja e TPMS violeta (propostas); contraste AA conferido
+- [x] Kit de peças em `src/componentes/ui/` (botão, cartão, selo, aviso) usando a cor `produto`; regras de uso
+- [x] Página `/padrao` ao vivo
+- [ ] Aprovação do dono (cores propostas, logos em vetor pendentes)
 
 ## Fase 3 — Páginas
 
@@ -56,7 +57,7 @@ Ordem trocada com o Padrão RR em 2026-12-05: a página `/padrao` precisa do pro
 
 ## Fase 6 — Levar o padrão aos outros
 
-- [ ] Site do Compressor nasce no Padrão RR
+- [ ] Site do RR Compression nasce no Padrão RR
 - [ ] Ajustar OBD PRO Site, Manager App e InfoTech ao `MARCA-RR.md`, um de cada vez, cada um no seu projeto e com aprovação
 
 ## Decisões pendentes do dono
@@ -64,6 +65,6 @@ Ordem trocada com o Padrão RR em 2026-12-05: a página `/padrao` precisa do pro
 1. **Hospedagem:** GitHub Pages com build automático (recomendado) ou Firebase Hosting.
 2. **Repositório:** mesmo repositório, branch `reconstrucao` (em uso nesta fase) ou pasta/repositório novos.
 3. **Produtos no site:** InfoTech, OBD PRO, Manager, Compressor e App com certeza? TPMS como "em desenvolvimento" ou fora? Campanhas, Stick e Chaves ficam fora (recomendado).
-4. **Nome oficial:** "RR Compression Pro" (usado na Central e no app) ou "RR Compressor"?
+4. ~~Nome oficial~~ decidido em 2026-12-07: **RR Compression**.
 5. **Preços no site institucional:** mostrar (como hoje) ou só levar ao site de cada produto (recomendado, evita preço desatualizado)?
 6. **Endereço do Manager:** usar rrmanager.com.br como principal?

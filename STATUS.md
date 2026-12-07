@@ -1,5 +1,26 @@
 # STATUS.md — Reconstrução do site RR Automotive
 
+## 2026-12-07 — Fase 2 (Padrão RR v1) pronta para aprovação
+
+**Feito**
+- Decisão do dono: nome oficial **RR Compression** (registrado no AGENTS.md).
+- `docs/MARCA-RR.md`: manual do Padrão RR v1 (marca, cores, cor de cada produto, fontes, peças, regras, como cada projeto segue o padrão, diferenças em relação ao que existe hoje).
+- `globals.css`: cores de Compression (laranja `#F0913A`) e TPMS (violeta `#8B7CF6`) como **proposta**.
+- Kit em `src/componentes/ui/`: botão, cartão, selo, aviso, sem cor fixa de produto (usam `--produto`).
+- Página `/padrao` com marca, cores, cor de cada produto lado a lado, fontes, botões, avisos, selos e regras.
+
+**Testado**
+- `npm run lint` sem erros; `npm run build` gera `/`, `/padrao` e `/_not-found`.
+- Contraste das cinco cores de produto calculado (todas acima de 4,5:1; tabela no MARCA-RR.md).
+- Captura de tela no Chrome em 1300 px e em 390 px (celular): sem estouro de largura, cores e fontes certas.
+
+**Observação para o dono**
+- Dourado do Manager, laranja do Compression e o amarelo de "Atenção" são tons próximos; lado a lado se distinguem, mas vale olhar em `/padrao`.
+
+**Próximo passo**
+- Dono aprova ou ajusta as cores propostas (Compression, TPMS) e o padrão.
+- Depois: Fase 3, páginas (início, produtos, história, Central, contato, privacidade).
+
 ## 2026-12-05 — Fase 1 (base do projeto) concluída, aguardando "pode seguir"
 
 **Feito**

@@ -30,7 +30,12 @@
   --produto-tinta: var(--rr-azul);
 }
 
-/* Cada produto troca só estas três cores; todo o resto do padrão continua igual. */
+/*
+ * Cada produto troca só estas três cores; todo o resto do padrão continua igual.
+ * --produto: botão principal e destaques · --produto-2: texto/ícone sobre fundo escuro e foco
+ * --produto-tinta: texto sobre --produto. Contrastes conferidos (AA) em docs/MARCA-RR.md.
+ * RR Automotive, RR InfoTech e App RR Automotive usam a cor padrão (creme).
+ */
 [data-produto="obd-pro"] {
   --produto: #1e9fe0;
   --produto-2: #5cc4f2;
@@ -40,6 +45,18 @@
   --produto: #d7a63a;
   --produto-2: #f1c75b;
   --produto-tinta: #2a1d00;
+}
+/* PROPOSTA: laranja do firmware Compression (--relativo, V2.3) e do app. */
+[data-produto="compression"] {
+  --produto: #f0913a;
+  --produto-2: #f7b36e;
+  --produto-tinta: #3a1a00;
+}
+/* PROPOSTA: o app usa verde provisório para o TPMS, mas é a cor de "sucesso"; violeta evita confusão. */
+[data-produto="tpms"] {
+  --produto: #8b7cf6;
+  --produto-2: #b3a8fa;
+  --produto-tinta: #16103f;
 }
 
 @theme inline {
