@@ -30,12 +30,14 @@ Ordem trocada com o Padrão RR em 2026-12-05: a página `/padrao` precisa do pro
 - [x] Cor de cada produto: RR/InfoTech/App creme, OBD PRO ciano, Manager dourado (em uso); Compression laranja e TPMS violeta (propostas); contraste AA conferido
 - [x] Kit de peças em `src/componentes/ui/` (botão, cartão, selo, aviso) usando a cor `produto`; regras de uso
 - [x] Página `/padrao` ao vivo
-- [ ] Aprovação do dono (cores propostas, logos em vetor pendentes)
+- [x] Aprovação do dono (2026-12-07: "aprovado, segue"; logos em vetor continuam pendentes)
 
 ## Fase 3 — Páginas
 
-- [ ] Início: o que é a RR, ecossistema, produtos
-- [ ] Página de cada produto (resumo, para quem, situação, botão para o site dele)
+- [x] `dados/produtos.ts` e `dados/contato.ts` (um só lugar para produtos e contatos)
+- [x] Cabeçalho (menu do celular sem JavaScript) e rodapé
+- [x] Início: topo, produtos (cartão na cor de cada um), ecossistema, a empresa, contato
+- [ ] Página de cada produto (decidir com o dono se vale a pena: hoje cada cartão leva direto ao site do produto)
 - [ ] Nossa história: linha do tempo InfoTech → OBD PRO → Manager → Compressor
 - [ ] Central de atualizações no visual novo (lendo os JSON no build)
 - [ ] Contato, Privacidade
@@ -66,5 +68,5 @@ Ordem trocada com o Padrão RR em 2026-12-05: a página `/padrao` precisa do pro
 2. **Repositório:** mesmo repositório, branch `reconstrucao` (em uso nesta fase) ou pasta/repositório novos.
 3. **Produtos no site:** InfoTech, OBD PRO, Manager, Compressor e App com certeza? TPMS como "em desenvolvimento" ou fora? Campanhas, Stick e Chaves ficam fora (recomendado).
 4. ~~Nome oficial~~ decidido em 2026-12-07: **RR Compression**.
-5. **Preços no site institucional:** mostrar (como hoje) ou só levar ao site de cada produto (recomendado, evita preço desatualizado)?
-6. **Endereço do Manager:** usar rrmanager.com.br como principal?
+5. **Preços no site institucional** (seguindo a recomendação: sem preços): mostrar (como hoje) ou só levar ao site de cada produto (recomendado, evita preço desatualizado)?
+6. ~~Endereço do Manager~~: rrmanager.com.br (é o domínio do sistema novo, conforme STATUS do Manager App).

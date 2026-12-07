@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Bebas_Neue, Exo_2, Share_Tech_Mono } from "next/font/google";
+import { Cabecalho } from "@/componentes/cabecalho";
+import { Rodape } from "@/componentes/rodape";
 import { SITE_PUBLICO, SITE_URL } from "@/dados/site";
 import "./globals.css";
 
@@ -36,7 +38,11 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="pt-BR" className={`${exo2.variable} ${bebas.variable} ${shareTechMono.variable} h-full antialiased`}>
-      <body className="flex min-h-full flex-col font-sans">{children}</body>
+      <body className="flex min-h-full flex-col font-sans">
+        <Cabecalho />
+        <div className="flex-1">{children}</div>
+        <Rodape />
+      </body>
     </html>
   );
 }

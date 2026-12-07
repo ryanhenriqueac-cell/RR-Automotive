@@ -1,5 +1,26 @@
 # STATUS.md — Reconstrução do site RR Automotive
 
+## 2026-12-07 — Fase 3, etapa 1 (início, cabeçalho, rodapé) pronta para o dono ver
+
+**Feito**
+- Padrão RR v1 aprovado pelo dono ("aprovado, segue").
+- `src/dados/produtos.ts`: 6 produtos com tipo, resumo, pontos, situação e link; `src/dados/contato.ts`: WhatsApp e Instagram.
+- Situação conferida em 2026-12-07: rrobdpro.com.br, rrmanager.com.br e rrinfotech.com.br no ar (200) = Disponível. RR Compression = Em breve (firmware final V2.4, sem canal de venda). App = Em breve (no plano do app, OBD e Compression ainda em simulação; falta bancada com aparelho real). TPMS = Em desenvolvimento (resultados ainda simulados), sem promessas de recurso.
+- Ícones SVG próprios (`componentes/icones.tsx`); sem fotos de produto (não há fotos reais; o render antigo do OBD tem selos CE/RoHS e o site do OBD deixou de usá-lo).
+- Cabeçalho fixo com menu do celular em `<details>` (sem JS) e rodapé com logo completo, produtos, links e contatos.
+- Página inicial: topo, produtos, ecossistema (com o aviso de que não há sincronização automática), a empresa, contato. Textos do site atual; no topo foi acrescentado "informação técnica".
+
+**Testado**
+- `npm run lint` sem erros; `npm run build` ok.
+- Capturas em 1300 px e 390 px: layout certo, fontes da marca carregando (servidas de /_next/static/media, 200).
+
+**Observação**
+- O link "Atualizações" ainda dá 404 no site novo: a Central entra numa próxima etapa (pasta `atualizacoes/` para `public/`).
+
+**Próximo passo**
+- Dono olha a página inicial e decide: página própria por produto ou só os cartões; página "Nossa história" (precisa das datas e marcos com o dono).
+- Depois: Central de atualizações no site novo.
+
 ## 2026-12-07 — Fase 2 (Padrão RR v1) pronta para aprovação
 
 **Feito**
