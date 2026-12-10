@@ -33,3 +33,6 @@ desktop.ini
 privado/
 senhas*.txt
 *senha*.txt
+
+# Cópia gerada por scripts/preparar-central.mjs (a oficial é atualizacoes/)
+/public/atualizacoes/

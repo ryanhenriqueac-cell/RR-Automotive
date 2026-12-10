@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/preparar-central.mjs",
     "dev": "next dev -p 3200",
+    "prebuild": "node scripts/preparar-central.mjs",
     "build": "next build",
     "lint": "eslint"
   },

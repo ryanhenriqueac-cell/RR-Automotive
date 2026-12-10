@@ -1,0 +1,3 @@
+# Arquivos da Central lidos pelos tablets: mesmos bytes em qualquer computador.
+atualizacoes/**/*.json text eol=lf
+*.apk binary

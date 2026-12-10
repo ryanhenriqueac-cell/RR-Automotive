@@ -46,7 +46,9 @@ src/
     contato.ts            WhatsApp e Instagram (um só lugar)
 public/
   marca/                  logos
-  atualizacoes/           arquivos da Central (JSON, APK) — mesmos caminhos de hoje
+  atualizacoes/           cópia gerada dos arquivos da Central (não editar)
+atualizacoes/             arquivos oficiais da Central (JSON, APK)
+scripts/                  preparar-central.mjs
 docs/
   MARCA-RR.md             manual do Padrão RR
   INVENTARIO.md, ARQUITETURA.md
@@ -63,10 +65,9 @@ Estes endereços continuam **idênticos**, com o mesmo formato de JSON:
 - `https://rrautomotive.com.br/atualizacoes/catalogo.json`
 - A página `https://rrautomotive.com.br/atualizacoes/`
 
-Como: os arquivos passam a morar em `public/atualizacoes/` e o build os copia para o mesmo caminho. A página da Central lê os JSON **no build** (já chega pronta, sem "Carregando…"); como todo push gera um build novo, publicar um APK continua sendo "rodar o script + commit + push".
+Como (implementado em 2026-12-10): os arquivos continuam em `atualizacoes/`, na raiz; `scripts/preparar-central.mjs` confere versões e sha256 e copia para `public/atualizacoes/` (gerada, fora do Git) antes do `dev` e do `build`. A página da Central lê os JSON **no build** (já chega pronta, sem "Carregando…"); como todo push gera um build novo, publicar um APK continua sendo "rodar o script + commit + push".
 
-Impacto fora deste repositório (a combinar com o dono, sem alterar o outro projeto agora):
-- `publicar_atualizacao.py` do App RR Automotive passa a usar `--raiz "D:/RR Automotive/Site RR Automotive/public"`. Só a instrução de uso muda; o script já aceita qualquer raiz.
+Impacto fora deste repositório: nenhum. O `publicar_atualizacao.py` do App RR Automotive continua com a mesma `--raiz`.
 
 Teste obrigatório antes da troca: baixar os cinco endereços acima da versão nova (local e publicada) e comparar com os atuais byte a byte; rodar no emulador do kit a busca de atualização.
 

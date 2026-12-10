@@ -1,5 +1,22 @@
 # STATUS.md — Reconstrução do site RR Automotive
 
+## 2026-12-10 — Fase 3, etapa 2 (Central de atualizações) pronta para o dono ver
+
+**Feito**
+- Página `/atualizacoes/` no Padrão RR, lendo os JSON no build (sem JavaScript para montar a lista). Âncoras `#app`, `#obd-pro` e `#compression` mantidas.
+- Os arquivos continuam em `atualizacoes/`; `scripts/preparar-central.mjs` copia para `public/atualizacoes/` antes do dev e do build. O script de publicação do app não muda.
+- Trava: o build para se um JSON estiver inválido, se o APK não existir ou se o sha256 não conferir.
+- Nome "RR Compression" no `catalogo.json`; `.gitattributes` fixa os JSON em LF e o APK como binário.
+
+**Testado**
+- `npm run lint` e `npm run build` ok; trava testada com sha256 errado (build barrado).
+- Comparação com o site no ar: `atualizacao.json`, APK 0.3.0 e os dois `versao.json` idênticos byte a byte; `catalogo.json` só muda o nome do Compression.
+- Capturas em 1300 px e 390 px sem problemas.
+- Não testado: emulador do kit (fica para a Fase 5).
+
+**Próximo passo**
+- Página de privacidade e contato. Com o dono: datas e marcos da "Nossa história", página por produto, situação dos produtos.
+
 ## 2026-12-07 — Fase 3, etapa 1 (início, cabeçalho, rodapé) pronta para o dono ver
 
 **Feito**

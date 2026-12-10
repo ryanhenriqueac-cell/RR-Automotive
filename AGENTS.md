@@ -17,7 +17,7 @@ Sem login, venda ou banco de dados: venda e cadastro ficam no site de cada produ
 ## Decisões confirmadas
 
 - 2026-12-05: Fase 0 aprovada pelo dono. Reconstrução na branch `reconstrucao` deste mesmo repositório (`ryanhenriqueac-cell/RR-Automotive`); a `main` continua sendo o site no ar até a troca.
-- 2026-12-07: nome oficial do compressor é **RR Compression** (sem "Pro"). A Central (`catalogo.json`) e o App RR Automotive ainda usam "RR Compression Pro": ajustar a Central junto da mudança da pasta `atualizacoes/`; o app é outro projeto (avisar o dono). A pasta `/atualizacoes/compression/` não muda.
+- 2026-12-07: nome oficial do compressor é **RR Compression** (sem "Pro"). A Central (`catalogo.json`) já usa o nome novo nesta branch (2026-12-10); o App RR Automotive ainda usa "RR Compression Pro" e é outro projeto (avisar o dono). A pasta `/atualizacoes/compression/` não muda.
 - Tecnologia: Next.js 16 (App Router), React 19, TypeScript, Tailwind 4, **exportação estática** (`out/`). Fontes por `next/font`, servidas do próprio domínio.
 
 ## Decisões em aberto (seguindo a recomendação até o dono decidir; ver PLANO.md)
@@ -33,6 +33,8 @@ Os endereços abaixo são lidos por aparelhos que já estão com clientes. **Nã
 - `/atualizacoes/app/atualizacao.json` e `/atualizacoes/app/rr-automotive-<versão>.apk` (App RR Automotive, `UpdateLogic.kt`)
 - `/atualizacoes/obd-pro/versao.json`, `/atualizacoes/compression/versao.json`, `/atualizacoes/catalogo.json`
 - A página `/atualizacoes/`
+
+A pasta oficial é `atualizacoes/` (raiz), onde o script do app grava. `public/atualizacoes/` é cópia gerada por `scripts/preparar-central.mjs`: não editar nem versionar.
 
 Antes da troca do site: comparar esses arquivos byte a byte com os atuais e testar a atualização no emulador do kit. O site não pode depender de domínios fora da lista liberada no Chrome do kit (`App RR Automotive/app/src/main/java/br/com/rrautomotive/app/kit/ChromePolicy.kt`).
 
@@ -55,6 +57,8 @@ Antes da troca do site: comparar esses arquivos byte a byte com os atuais e test
 
 ## This is NOT the Next.js you know
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->

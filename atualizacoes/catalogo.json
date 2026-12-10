@@ -26,7 +26,7 @@
     },
     {
       "id": "compression",
-      "nome": "RR Compression Pro",
+      "nome": "RR Compression",
       "resumo": "Compressão absoluta e relativa dos cilindros.",
       "imagem": "../logo-rr-automotive.png",
       "fonte": "compression/versao.json",

@@ -20,8 +20,8 @@ Ordem trocada com o Padrão RR em 2026-12-05: a página `/padrao` precisa do pro
 - [x] Tokens de cor com a cor do produto em variável (`--produto`), base do Padrão RR
 - [x] Página inicial provisória com "noindex" (`dados/site.ts`)
 - [ ] Script de otimização de imagens (fica para a Fase 4)
-- [ ] Central de atualizações movida para `public/atualizacoes/` sem mudar endereço (fica para perto da troca, para não divergir da `main`, onde o app publica as versões novas)
-- [ ] `dados/produtos.ts` e `dados/contato.ts` (Fase 3, junto das páginas)
+- [x] Central de atualizações sem mudar endereço (2026-12-10): a pasta oficial continua `atualizacoes/`; `scripts/preparar-central.mjs` copia para `public/atualizacoes/` antes do dev e do build
+- [x] `dados/produtos.ts` e `dados/contato.ts` (feito na Fase 3)
 
 ## Fase 2 — Padrão RR (manual da marca)
 
@@ -39,7 +39,7 @@ Ordem trocada com o Padrão RR em 2026-12-05: a página `/padrao` precisa do pro
 - [x] Início: topo, produtos (cartão na cor de cada um), ecossistema, a empresa, contato
 - [ ] Página de cada produto (decidir com o dono se vale a pena: hoje cada cartão leva direto ao site do produto)
 - [ ] Nossa história: linha do tempo InfoTech → OBD PRO → Manager → Compressor
-- [ ] Central de atualizações no visual novo (lendo os JSON no build)
+- [x] Central de atualizações no visual novo (lendo os JSON no build)
 - [ ] Contato, Privacidade
 - [ ] Reaproveitar o que funciona hoje: demonstração do OBD PRO e calculadora do Manager (decidir com o dono)
 
@@ -52,6 +52,7 @@ Ordem trocada com o Padrão RR em 2026-12-05: a página `/padrao` precisa do pro
 
 ## Fase 5 — Publicação (só com autorização do dono)
 
+- [ ] Antes da troca: trazer da `main` as versões do app publicadas depois da 0.3.0 e tirar da raiz o site antigo (só com autorização)
 - [ ] GitHub Actions que gera e publica o site
 - [ ] Ensaio: conferir os endereços da Central byte a byte e a atualização no emulador do kit
 - [ ] Troca da fonte do GitHub Pages; plano de volta se algo falhar
