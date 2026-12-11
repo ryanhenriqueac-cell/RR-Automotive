@@ -53,9 +53,11 @@ Ordem trocada com o Padrão RR em 2026-12-05: a página `/padrao` precisa do pro
 
 ## Fase 5 — Publicação (só com autorização do dono)
 
-- [ ] Antes da troca: trazer da `main` as versões do app publicadas depois da 0.3.0 e tirar da raiz o site antigo (só com autorização)
-- [ ] GitHub Actions que gera e publica o site
-- [ ] Ensaio: conferir os endereços da Central byte a byte e a atualização no emulador do kit
+- [ ] Antes da troca: trazer da `main` as versões do app publicadas depois da 0.3.0; o site antigo fica na raiz como plano de volta
+- [x] GitHub Actions que gera e publica o site (`.github/workflows/publicar.yml`; ainda não rodou: só roda na `main`)
+- [x] Roteiro da troca e da volta: `docs/PUBLICACAO.md`
+- [x] Ensaio: site gerado do zero numa cópia limpa e Central conferida byte a byte
+- [ ] Atualização no emulador do kit
 - [ ] Troca da fonte do GitHub Pages; plano de volta se algo falhar
 - [ ] Conferir rrautomotive.com.br, Central e tablets depois da troca
 

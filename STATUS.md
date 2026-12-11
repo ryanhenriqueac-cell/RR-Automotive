@@ -1,5 +1,21 @@
 # STATUS.md — Reconstrução do site RR Automotive
 
+## 2026-12-11 — Fase 5 preparada, aguardando a autorização do dono para publicar
+
+**Feito**
+- `.github/workflows/publicar.yml`: a cada push na `main`, gera e publica o site. Nada foi enviado ao GitHub.
+- `npm run conferir-central`: compara a Central gerada (ou a publicada) com os arquivos oficiais, byte a byte.
+- `docs/PUBLICACAO.md`: passo a passo da troca, conferência e volta. Site antigo mantido na raiz e `.nojekyll` para a volta funcionar.
+
+**Testado**
+- Cópia limpa do repositório: `npm ci`, lint, build e conferência da Central ok (no Windows; o GitHub usa Linux).
+- Comparação com o site no ar: só o `catalogo.json` difere (nome do RR Compression).
+- Consulta ao GitHub: Pages hoje em "branch main", domínio e HTTPS ligados.
+- Não testado: a publicação no GitHub e o emulador do kit.
+
+**Próximo passo**
+- Dono autoriza a troca (`docs/PUBLICACAO.md`). Sem resposta, valem as recomendações: só cartões por produto, situações como estão, privacidade só com WhatsApp, "Nossa história" depois.
+
 ## 2026-12-11 — Fase 4 (qualidade), falta só o teste em aparelho real
 
 **Feito**

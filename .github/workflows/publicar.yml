@@ -1,0 +1,46 @@
+# Gera o site e publica no GitHub Pages a cada push na main (inclusive quando o app publica um APK novo na Central).
+# Só funciona com a fonte do Pages em "GitHub Actions". Passo a passo e volta atrás: docs/PUBLICACAO.md.
+name: Publicar site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Uma publicação por vez; a que já começou termina.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - name: Conferir os arquivos da Central
+        run: npm run conferir-central
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: out
+
+  publicar:
+    needs: gerar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5

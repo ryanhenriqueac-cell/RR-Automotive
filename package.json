@@ -7,6 +7,7 @@
     "dev": "next dev -p 3200",
     "prebuild": "node scripts/preparar-central.mjs",
     "build": "next build",
+    "conferir-central": "node scripts/conferir-central.mjs",
     "lint": "eslint"
   },
   "dependencies": {
