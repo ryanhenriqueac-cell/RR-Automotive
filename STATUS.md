@@ -1,5 +1,23 @@
 # STATUS.md — Reconstrução do site RR Automotive
 
+## 2026-12-11 — Fase 4 (qualidade), falta só o teste em aparelho real
+
+**Feito**
+- Logos em WebP (cabeçalho de 10 KB para 3 KB, rodapé de 76 KB para 12 KB); ícones quadrados do site (`favicon.ico`, `icon.png`, `apple-icon.png`).
+- SEO: endereço canônico, Open Graph com imagem própria (`public/marca/compartilhar.jpg`), `sitemap.xml`, `robots.txt`, dados da empresa (schema.org). `/padrao/` fora do Google sempre; o resto segue com "noindex" até a publicação.
+- Página 404 em português. Textos "aguardando aprovação" do Padrão RR corrigidos.
+
+**Testado**
+- `npm run lint` e `npm run build` ok. Nenhum recurso carregado de outro domínio.
+- Lighthouse de celular no site gerado (servidor local): desempenho 93 a 97 (uma primeira medição do início deu 77 e não se repetiu em três novas), acessibilidade 100, boas práticas 100, SEO 69 só por causa do "noindex".
+- Não testado: Chrome do kit e celular de verdade.
+
+**Observação para o dono (projeto do app)**
+- O Chrome do kit (`ChromePolicy.kt`) não libera instagram.com, rrobdpro.com.br nem rrinfotech.com.br: no tablet, esses links do site abrem bloqueados.
+
+**Próximo passo**
+- Respostas do dono (história, situação dos produtos, página por produto, CNPJ/e-mail). Depois: preparar a Fase 5, que só publica com autorização.
+
 ## 2026-12-11 — Fase 3, etapa 3 (contato e privacidade) pronta para o dono ver
 
 **Feito**

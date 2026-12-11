@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /*
- * Padrão RR v1 — PROPOSTA, aguardando aprovação do dono (docs/MARCA-RR.md).
+ * Padrão RR v1, aprovado pelo dono em 2026-12-07 (docs/MARCA-RR.md).
  * Base comum a todos os sites RR + cor de destaque de cada produto em --produto.
  */
 :root {

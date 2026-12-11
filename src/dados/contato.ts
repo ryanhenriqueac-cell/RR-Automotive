@@ -1,6 +1,6 @@
 /** Contatos públicos da RR Automotive (os mesmos do site antigo). Único lugar do site com estes dados. */
 
-const WHATSAPP_NUMERO = "5531997851561";
+export const WHATSAPP_NUMERO = "5531997851561";
 
 export const INSTAGRAM = {
   usuario: "@rrautomotivebr",

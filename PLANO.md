@@ -19,7 +19,7 @@ Ordem trocada com o Padrão RR em 2026-12-05: a página `/padrao` precisa do pro
 - [x] Fontes por `next/font`, logos em `public/marca/`
 - [x] Tokens de cor com a cor do produto em variável (`--produto`), base do Padrão RR
 - [x] Página inicial provisória com "noindex" (`dados/site.ts`)
-- [ ] Script de otimização de imagens (fica para a Fase 4)
+- [x] ~~Script de otimização de imagens~~ dispensado na Fase 4: o site só tem 2 logos
 - [x] Central de atualizações sem mudar endereço (2026-12-10): a pasta oficial continua `atualizacoes/`; `scripts/preparar-central.mjs` copia para `public/atualizacoes/` antes do dev e do build
 - [x] `dados/produtos.ts` e `dados/contato.ts` (feito na Fase 3)
 
@@ -45,10 +45,11 @@ Ordem trocada com o Padrão RR em 2026-12-05: a página `/padrao` precisa do pro
 
 ## Fase 4 — Qualidade
 
-- [ ] Imagens WebP/AVIF em tamanhos certos
-- [ ] SEO: títulos, descrição, Open Graph, sitemap, robots, canônica, dados estruturados (Organization)
-- [ ] Teste no celular, no computador e no Chrome do kit (sem domínios bloqueados)
-- [ ] Lighthouse (meta: 90+ em desempenho, acessibilidade, boas práticas e SEO)
+- [x] Imagens WebP em tamanhos certos (só há 2 logos: convertidos à mão, sem script)
+- [x] SEO: títulos, descrição, Open Graph, sitemap, robots, canônica, dados estruturados (Organization)
+- [x] Teste no computador e em tela de celular; site sem recursos de fora
+- [ ] Teste no Chrome do kit e em celular de verdade; decidir a liberação do Instagram, rrobdpro.com.br e rrinfotech.com.br no kit (projeto do app)
+- [x] Lighthouse (2026-12-11: desempenho 93 a 97, acessibilidade 100, boas práticas 100; SEO 69 só pelo "noindex"; medir de novo na publicação) (meta: 90+ em desempenho, acessibilidade, boas práticas e SEO)
 
 ## Fase 5 — Publicação (só com autorização do dono)
 

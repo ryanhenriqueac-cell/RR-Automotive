@@ -16,7 +16,7 @@ export function Cabecalho() {
     <header className="sticky top-0 z-40 border-b border-linha bg-fundo/90 backdrop-blur">
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
         <Link href="/" className="flex items-center gap-3" aria-label="RR Automotive, página inicial">
-          <Image src="/marca/rr-logo-curto.png" alt="" width={255} height={178} className="h-9 w-auto rounded" priority />
+          <Image src="/marca/rr-logo-curto.webp" alt="" width={255} height={178} className="h-9 w-auto rounded" priority />
           <span className="font-titulo text-2xl tracking-[0.12em] text-rr-creme">RR Automotive</span>
         </Link>
 

@@ -9,9 +9,11 @@ import { Selo } from "@/componentes/ui/selo";
 export const metadata: Metadata = {
   title: "Padrão RR",
   description: "Manual vivo da marca RR Automotive: cores, fontes e peças visuais de todos os produtos.",
+  // Manual interno: fica acessível pelo endereço, mas fora do Google.
+  robots: { index: false, follow: false },
 };
 
-// Manual vivo do Padrão RR v1 (docs/MARCA-RR.md). PROPOSTA até a aprovação do dono.
+// Manual vivo do Padrão RR v1 (docs/MARCA-RR.md), aprovado pelo dono em 2026-12-07.
 
 const OFICIAIS = [
   { nome: "Azul RR", hex: "#002449", uso: "Marca, faixas, cabeçalhos", classe: "bg-rr-azul" },
@@ -73,10 +75,10 @@ export default function Padrao() {
   return (
     <main className="mx-auto w-full max-w-6xl px-5 py-12 sm:px-8">
       <header className="flex flex-wrap items-center gap-5">
-        <Image src="/marca/rr-logo-curto.png" alt="RR" width={255} height={178} className="h-14 w-auto" priority />
+        <Image src="/marca/rr-logo-curto.webp" alt="RR" width={255} height={178} className="h-14 w-auto" priority />
         <div>
           <h1 className="font-titulo text-5xl tracking-wide text-rr-creme sm:text-6xl">Padrão RR</h1>
-          <p className="text-texto-suave">Versão 1 · proposta de dezembro de 2026 · aguardando aprovação</p>
+          <p className="text-texto-suave">Versão 1 · aprovada em dezembro de 2026</p>
         </div>
       </header>
       <p className="mt-6 max-w-3xl text-lg">
@@ -87,11 +89,11 @@ export default function Padrao() {
       <Secao id="marca" titulo="Marca" texto="Logo curto no cabeçalho, no ícone do site e em espaços pequenos. Logo completo no rodapé e em materiais institucionais.">
         <div className="grid gap-4 sm:grid-cols-2">
           <Cartao className="flex flex-col items-center gap-3">
-            <Image src="/marca/rr-logo-curto.png" alt="Logo curto RR" width={255} height={178} className="h-24 w-auto" />
+            <Image src="/marca/rr-logo-curto.webp" alt="Logo curto RR" width={255} height={178} className="h-24 w-auto" />
             <p className="text-sm text-texto-suave">Logo curto · rr-logo-curto.png</p>
           </Cartao>
           <Cartao className="flex flex-col items-center gap-3">
-            <Image src="/marca/rr-automotive-logo-recortado.png" alt="Logo completo RR Automotive" width={1312} height={1020} className="h-24 w-auto" />
+            <Image src="/marca/rr-automotive-logo-recortado.webp" alt="Logo completo RR Automotive" width={372} height={289} className="h-24 w-auto" />
             <p className="text-sm text-texto-suave">Logo completo · rr-automotive-logo-recortado.png</p>
           </Cartao>
         </div>

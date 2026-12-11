@@ -28,7 +28,16 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   // Fora do Google até a troca do site (Fase de publicação): o site antigo continua sendo o oficial.
   robots: SITE_PUBLICO ? { index: true, follow: true } : { index: false, follow: false },
-  icons: { icon: "/marca/rr-logo-curto.png" },
+  // "./" = o endereço da própria página, sem repetir em cada uma.
+  alternates: { canonical: "./" },
+  openGraph: {
+    type: "website",
+    locale: "pt_BR",
+    siteName: "RR Automotive",
+    url: "./",
+    images: [{ url: "/marca/compartilhar.jpg", width: 1200, height: 630, alt: "RR Automotive: a oficina do futuro começa agora" }],
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {

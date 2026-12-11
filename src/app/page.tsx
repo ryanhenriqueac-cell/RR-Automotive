@@ -1,8 +1,9 @@
 import { CartaoProduto } from "@/componentes/cartao-produto";
 import { IconeInstagram, IconeWhatsApp } from "@/componentes/icones";
 import { classesBotao } from "@/componentes/ui/botao";
-import { INSTAGRAM, linkWhatsApp } from "@/dados/contato";
+import { INSTAGRAM, WHATSAPP_NUMERO, linkWhatsApp } from "@/dados/contato";
 import { PRODUTOS } from "@/dados/produtos";
+import { SITE_URL } from "@/dados/site";
 
 // Textos do hero, da empresa e do contato vêm do site atual (docs/INVENTARIO.md, item 2), aprovados pelo dono.
 
@@ -18,6 +19,17 @@ const PILARES = [
   { titulo: "Suporte próximo", texto: "Atendimento direto de quem conhece o produto e sua aplicação." },
 ];
 
+// Apresenta a empresa ao Google (schema.org).
+const DADOS_EMPRESA = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "RR Automotive",
+  url: `${SITE_URL}/`,
+  logo: `${SITE_URL}/marca/rr-automotive-logo-completo.png`,
+  sameAs: [INSTAGRAM.url],
+  contactPoint: { "@type": "ContactPoint", contactType: "customer service", telephone: `+${WHATSAPP_NUMERO}`, availableLanguage: "pt-BR" },
+};
+
 function Rotulo({ children }: { children: string }) {
   return <p className="font-mono text-sm uppercase tracking-[0.2em] text-rr-creme/80">{children}</p>;
 }
@@ -25,6 +37,7 @@ function Rotulo({ children }: { children: string }) {
 export default function Inicio() {
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(DADOS_EMPRESA) }} />
       {/* Topo */}
       <section className="mx-auto w-full max-w-6xl px-5 pt-16 pb-20 sm:px-8 sm:pt-24">
         <Rotulo>Engenharia brasileira · Hardware + Software</Rotulo>

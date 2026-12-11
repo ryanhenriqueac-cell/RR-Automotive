@@ -9,7 +9,7 @@ export function Rodape() {
     <footer className="mt-16 border-t border-linha bg-superficie/60">
       <div className="mx-auto grid w-full max-w-6xl gap-10 px-5 py-12 sm:px-8 md:grid-cols-[1.2fr_1fr_1fr]">
         <div>
-          <Image src="/marca/rr-automotive-logo-recortado.png" alt="RR Automotive" width={1312} height={1020} className="h-24 w-auto rounded-lg" />
+          <Image src="/marca/rr-automotive-logo-recortado.webp" alt="RR Automotive" width={372} height={289} className="h-24 w-auto rounded-lg" />
           <p className="mt-4 max-w-xs text-sm text-texto-suave">Tecnologia brasileira para a reparação automotiva.</p>
         </div>
 
