@@ -44,6 +44,16 @@ export function Rodape() {
               </Link>
             </li>
             <li>
+              <Link href="/contato/" className="text-texto-suave hover:text-texto">
+                Contato
+              </Link>
+            </li>
+            <li>
+              <Link href="/privacidade/" className="text-texto-suave hover:text-texto">
+                Política de privacidade
+              </Link>
+            </li>
+            <li>
               <a href={linkWhatsApp()} target="_blank" rel="noopener" className="inline-flex items-center gap-2 text-texto-suave hover:text-texto">
                 <IconeWhatsApp className="h-4 w-4" /> WhatsApp
               </a>

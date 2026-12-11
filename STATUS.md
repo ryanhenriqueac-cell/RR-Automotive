@@ -1,5 +1,17 @@
 # STATUS.md — Reconstrução do site RR Automotive
 
+## 2026-12-11 — Fase 3, etapa 3 (contato e privacidade) pronta para o dono ver
+
+**Feito**
+- `/contato/`: três assuntos que abrem o WhatsApp com mensagem pronta, mais Instagram. Link no menu e no rodapé.
+- `/privacidade/`: descreve só o que o site faz (sem cadastro, cookies ou contagem de visitas; GitHub Pages, WhatsApp e Instagram) e leva às políticas dos produtos. Link no rodapé.
+
+**Testado**
+- `npm run lint` e `npm run build` ok; as duas páginas conferidas no computador e no celular. As três políticas dos produtos estão no ar (200).
+
+**Próximo passo**
+- Com o dono: CNPJ/e-mail na política, "Nossa história", situação dos produtos, página por produto. Depois: Fase 4 (qualidade).
+
 ## 2026-12-10 — Fase 3, etapa 2 (Central de atualizações) pronta para o dono ver
 
 **Feito**

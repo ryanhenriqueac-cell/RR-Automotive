@@ -8,6 +8,7 @@ const LINKS = [
   { href: "/#produtos", rotulo: "Produtos" },
   { href: "/#sobre", rotulo: "A RR" },
   { href: "/atualizacoes/", rotulo: "Atualizações" },
+  { href: "/contato/", rotulo: "Contato" },
 ];
 
 export function Cabecalho() {

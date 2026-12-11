@@ -40,7 +40,7 @@ Ordem trocada com o Padrão RR em 2026-12-05: a página `/padrao` precisa do pro
 - [ ] Página de cada produto (decidir com o dono se vale a pena: hoje cada cartão leva direto ao site do produto)
 - [ ] Nossa história: linha do tempo InfoTech → OBD PRO → Manager → Compressor
 - [x] Central de atualizações no visual novo (lendo os JSON no build)
-- [ ] Contato, Privacidade
+- [x] Contato, Privacidade (2026-12-11; falta o dono dizer se quer CNPJ e e-mail na política)
 - [ ] Reaproveitar o que funciona hoje: demonstração do OBD PRO e calculadora do Manager (decidir com o dono)
 
 ## Fase 4 — Qualidade
